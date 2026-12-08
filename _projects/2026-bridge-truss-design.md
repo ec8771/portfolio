@@ -22,7 +22,7 @@ spanning a 12-meter section of the Ithaca Gorge. The bridge must support pedestr
 
 The Ithaca community proposes constructing a lightweight pedestrian bridge across a narrow gorge. The bridge must provide safe pedestrian access while minimizing 
 the quantity of structural material required. This poses constraint and optimization challenges, since increasing member dimensions improves axial strength and 
-buckling resistance, but simultaneously increases material usage. On the other hand, reducing cross-sectional dimensions improves material efficiency, but this may 
+buckling resistance, but simultaneously increases material usagef. On the other hand, reducing cross-sectional dimensions improves material efficiency, but this may 
 lead to deformation.
 
 ## 1.2 Design objectives
@@ -114,25 +114,25 @@ The second moment of area is **I=(B^4-(B-2t)^4)/(12)=208,492 mm^4**.
 
 Equilibrium equations (**sum F_x=0**, **sum F_y=0**) are applied at each joint using method of joints. Work is shown in the diagram below, and the following table summarizes the forces for one longitudinal truss.
 
-| Member | Connectivity | Force (kN) | Type |
-|---|---|---:|---|
-| Bottom chord | B0–B1 | 0.000 | Zero |
-| Bottom chord | B1–B2 | +8.028 | Tension |
-| Bottom chord | B2–B3 | +8.028 | Tension |
-| Bottom chord | B3–B4 | 0.000 | Zero |
-| Top chord | T0–T1 | -8.028 | Compression |
-| Top chord | T1–T2 | -10.704 | Compression |
-| Top chord | T2–T3 | -10.704 | Compression |
-| Top chord | T3–T4 | -8.028 | Compression |
-| Vertical | B0–T0 | -6.623 | Compression |
-| Vertical | B1–T1 | -2.407 | Compression |
-| Vertical | B2–T2 | -0.182 | Compression |
-| Vertical | B3–T3 | -2.407 | Compression |
-| Vertical | B4–T4 | -6.623 | Compression |
-| Diagonal | T0–B1 | +10.281 | Tension |
-| Diagonal | T1–B2 | +3.427 | Tension |
-| Diagonal | T4–B3 | +10.281 | Tension |
-| Diagonal | T3–B2 | +3.427 | Tension |
+| Member | Force (kN) | Type |
+|---|---:|---|
+| FG | 0.000 | Zero |
+| GH | +8.028 | Tension |
+| HI | +8.028 | Tension |
+| IJ | 0.000 | Zero |
+| AB | -8.028 | Compression |
+| BC | -10.704 | Compression |
+| CD | -10.704 | Compression |
+| DE | -8.028 | Compression |
+| AF | Compression |
+| BG | -2.407 | Compression |
+| CH | -0.182 | Compression |
+| DI | -2.407 | Compression |
+| EJ | -6.623 | Compression |
+| BF | +10.281 | Tension |
+| BH | +3.427 | Tension |
+| DH | +10.281 | Tension |
+| DJ | +3.427 | Tension |
 
 The maximum tensile force is **10.281 kN**, and the maximum compressive force is **10.704 kN**.
 
