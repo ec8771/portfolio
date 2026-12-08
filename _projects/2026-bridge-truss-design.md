@@ -203,7 +203,7 @@ Recall that the mass of one longitudinal truss is **179 kg**. Therefore, the mas
 Out of the three designs, the selected design A (40 x 40 x 3 mm) satisfies all FOS calculations (tensile and compressive stress, buckling, and vertical deflection requirements). In comparison, design B (50 x 50 x 3 mm), though it satisfies design requirements, has a larger structural mass and is thus less desirable. Design C (30 x 30 x 3 mm) fails the required buckling factor of safety (1.15 < 2). The calculations for member forces and deflections are listed below.
 
 | Design | Cross-section (mm) | Area (mm^2) | Total mass (kg) | FOS_min | Deflection_max |
-|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|
 | A | 40 × 40 × 3 mm | 444 | 358.1 | 2.86 | 
 | B | 50 × 50 × 3 mm | 564 | 454.8 | 5.70 | 2.22 | 
 | C | 30 × 30 × 3 mm | 324 | 262.0 | 1.15 |
