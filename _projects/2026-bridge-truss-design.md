@@ -71,16 +71,7 @@ kN total vertical load.
 I chose a Pratt truss for design, since it puts long diagonal members in tension, while keeping shorter vertical members in compression. This
 design type saves material and weight. Because tension members resist buckling, thinner and lighter materials can be used. 
 
-My bridge will use 4 panels, each of the length:
-
-$$
-a=\frac{L}{n}=\frac{12}{4}=3\text{ m}
-$$
-
-The diagonal length is:
-
-$$
-L_d=\sqrt{3^2+2.4^2}=3.842\text{ m}
+My bridge will use 4 panels, each of the length **12/4=3m**. The diagonal length is **sqrt(3^2+2.4^2)=3.842m**
 $$
 
 # 4. Structural Loading and Support Reactions
@@ -109,12 +100,8 @@ $$
 
 ## 7.1 Factor of Safety
 
-The factor of safety is calculated as:
+The factor of safety is calculated as: **FOS=Nominal member capacity/Calculated member demand**
 
-$$
-FOS=\frac{\text{Nominal member capacity}}
-{\text{Calculated member demand}}
-$$
 
 ## 7.2 Tensile yielding
 
@@ -123,15 +110,3 @@ $$
 # 8. Design Comparison
 
 # 9. Final Engineering Recommendations
-
-<script>
-  MathJax = {
-    tex: {
-      inlineMath: [['$', '$'], ['\\(', '\\)']],
-      displayMath: [['$$', '$$'], ['\\[', '\\]']]
-    }
-  };
-</script>
-<script id="MathJax-script" async src="https://jsdelivr.net"></script>
-
-
