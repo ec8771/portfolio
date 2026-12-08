@@ -48,11 +48,8 @@ member.
 | Total pedestrian load | 30 kN |
 | Minimum factor of safety | 2.0 |
 | Maximum vertical deflection | 25 mm |
-| Left support | Pin |
-| Right support | Roller |
+| Left support, Right support | Pin, roller |
 | Structural configuration | Planar, pin-jointed truss |
-| Member geometry | Straight |
-| Overall configuration | Symmetric |
 
 ## 2.2 Loading Considerations
 • The bridge must support a uniformly distributed pedestrian load equivalent to a 30
