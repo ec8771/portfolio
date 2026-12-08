@@ -8,3 +8,85 @@ featured: true   # change to true to always show this project on your home page
 image: 
 imagealt: 
 ---
+
+# Executive Summary
+
+The Ithaca community is planning to construct a lightweight pedestrian bridge across a narrow gorge. This project develops a preliminary structural design for the bridge,
+spanning a 12-meter section of the Ithaca Gorge. The bridge must support pedestrians safely while minimizing the amount of material used in its construction. 
+
+---
+
+# 1. Project Background and Engineering Objectives
+
+## 1.1 Project background
+
+The Ithaca community proposes constructing a lightweight pedestrian bridge across a narrow gorge. The bridge must provide safe pedestrian access while minimizing 
+the quantity of structural material required. This poses constraint and optimization challenges, since increasing member dimensions improves axial strength and 
+buckling resistance, but simultaneously increases material usage. On the other hand, reducing cross-sectional dimensions improves material efficiency. but this may 
+lead to deformation.
+
+## 1.2 Design objectives
+
+My goal is to:
+1. Proposing a suitable truss configuration.
+2. Selecting appropriate material, cross-sectional geometry and dimensions of each
+member.
+3. Verifying that the structure meets the required factor of safety.
+4. Minimizing the total weight of the structure while satisfying all design requirements.
+
+## 1.3 Broader engineering motivation
+
+---
+
+# 2. Design Requirements
+
+## 2.1 Specifications
+
+## 2.2 Loading Considerations
+• The bridge must support a uniformly distributed pedestrian load equivalent to a 30
+kN total vertical load.
+• The loading must be transferred symmetrically to the two longitudinal trusses.
+• Include the self-weight of the truss members in your final design verification.
+• Rigid.
+• Constructed from straight members connected by idealized pin joints.
+• Symmetrical about the centerline of the bridge.
+
+
+# 3. Preliminary Truss Configuration
+
+
+# 4. Structural Loading and Support Reactions
+
+
+# 5. Material and Cross-Section Selection
+
+
+# 6. Complete Member-Force Analysis
+
+
+# 7. Self-Weight and Updated Support Reactions
+
+# 8. Strength and Factor-of-Safety Verification
+
+# 9. Vertical Deflection — Unit-Load Method
+
+## 9.1 Objective
+
+# 10. Structural Mass Calculation
+
+# 11. Design Iterations and Mass Optimization
+
+
+# 12. Multi-Criteria Engineering Decision Analysis
+
+
+# 13. Sustainability and Renewable Energy Engineering Perspective
+
+
+# 14. Limitations 
+
+
+# 15. Final Engineering Recommendations
+
+# References
+
