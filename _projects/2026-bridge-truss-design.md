@@ -22,7 +22,7 @@ spanning a 12-meter section of the Ithaca Gorge. The bridge must support pedestr
 
 The Ithaca community proposes constructing a lightweight pedestrian bridge across a narrow gorge. The bridge must provide safe pedestrian access while minimizing 
 the quantity of structural material required. This poses constraint and optimization challenges, since increasing member dimensions improves axial strength and 
-buckling resistance, but simultaneously increases material usage. On the other hand, reducing cross-sectional dimensions improves material efficiency. but this may 
+buckling resistance, but simultaneously increases material usage. On the other hand, reducing cross-sectional dimensions improves material efficiency, but this may 
 lead to deformation.
 
 ## 1.2 Design objectives
@@ -42,6 +42,20 @@ member.
 
 ## 2.1 Specifications
 
+| Parameter | Required specification |
+|---|---:|
+| Bridge span | 12.0 m |
+| Bridge width | 2.0 m |
+| Truss height | 2.0–3.0 m |
+| Total pedestrian load | 30 kN |
+| Minimum factor of safety | 2.0 |
+| Maximum vertical deflection | 25 mm |
+| Left support | Pin |
+| Right support | Roller |
+| Structural configuration | Planar, pin-jointed truss |
+| Member geometry | Straight |
+| Overall configuration | Symmetric |
+
 ## 2.2 Loading Considerations
 • The bridge must support a uniformly distributed pedestrian load equivalent to a 30
 kN total vertical load.
@@ -53,6 +67,22 @@ kN total vertical load.
 
 
 # 3. Preliminary Truss Configuration
+
+
+## 3.1 Factor of Safety
+
+The factor of safety is calculated as:
+
+\[
+FOS=\frac{\text{Nominal member capacity}}
+{\text{Calculated member demand}}
+\]
+
+
+## 3.2 Truss Type
+
+I chose a Pratt truss for design, since it puts long diagonal members in tension, while keeping shorter vertical members in compression. This
+design type saves material and weight. Because tension members resist buckling, thinner and lighter materials can be used. 
 
 
 # 4. Structural Loading and Support Reactions
@@ -69,8 +99,6 @@ kN total vertical load.
 # 8. Strength and Factor-of-Safety Verification
 
 # 9. Vertical Deflection — Unit-Load Method
-
-## 9.1 Objective
 
 # 10. Structural Mass Calculation
 
