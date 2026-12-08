@@ -11,8 +11,7 @@ imagealt:
 
 # Executive Summary
 
-The Ithaca community is planning to construct a lightweight pedestrian bridge across a narrow gorge. This project develops a preliminary structural design for the bridge,
-spanning a 12-meter section of the Ithaca Gorge. The bridge must support pedestrians safely while minimizing the amount of material used in its construction. 
+The Ithaca community is planning to construct a lightweight pedestrian bridge across a narrow gorge. This project develops a preliminary structural design for the bridge, spanning a 12-meter section of the Ithaca Gorge. The bridge must support pedestrians safely while minimizing the amount of material used in its construction. 
 
 ---
 
@@ -65,7 +64,7 @@ kN total vertical load.
 
 ## 3.1 Truss Type
 
-I chose a Pratt truss for design, since it puts long diagonal members in tension, while keeping shorter vertical members in compression. This design type saves material and weight. Because tension members resist buckling, thinner and lighter materials can be used. 
+I chose a Pratt truss for design, since it puts long diagonal members in tension, while keeping shorter vertical members in compression. This design type saves material and weight. Because tension members resist buckling, thinner and lighter materials can be used. Other types of trusses considered were Warren and Howe.
 
 ## 3.2 Truss Dimensions
 My bridge will use 4 panels, each of the length **12/4=3m**. The diagonal length is **sqrt(3^2+2.4^2)=3.842m**. There are five bottom joints and five top joints, giving ten joints total. There are 17 members (4 bottom, 4 top, 5 vertical, and 4 diagonal). The truss will be supported by a pin at the left end and a roller at the right end.
@@ -112,7 +111,7 @@ The second moment of area is **I=(B^4-(B-2t)^4)/(12)=208,492 mm^4**.
 Equilibrium equations (**sum F_x=0**, **sum F_y=0**) are applied at each joint using method of joints. Work is shown in the diagram below, and the following table summarizes the forces for one longitudinal truss.
 
 | Member | Force (kN) | Type |
-|---|---:|---|
+|---|---|---|
 | FG | 0.000 | Zero |
 | GH | +8.028 | Tension |
 | HI | +8.028 | Tension |
@@ -135,7 +134,7 @@ The maximum tensile force is **10.281 kN**, and the maximum compressive force is
 
 ## 6.2 Self-weight and updated reactions
 
-The total member length is **4(3)+4(3)+5(2.4)+4(3.842)=51.367 m**. The mass of one truss is **(7850)(564e-6)(51.367)=227.4 kg**. The self-weight is **W=227.4(9.81)=2.23 kN**. The total vertical load per truss is **15+2.23=17.23**. By symmetry, the updated support reactions are: ** A_y=B_y=17.23/2=8.62 kN**.
+The total member length is **4(3)+4(3)+5(2.4)+4(3.842)=51.367 m**. The mass of one truss is **(7850)(564e-6)(51.367)=227.4 kg**. The self-weight is **W=227.4(9.81)=2.23 kN**. The total vertical load per truss is **15+2.23=17.23**. By symmetry, the updated support reactions are: **A_y=B_y=17.23/2=8.62 kN**.
 
 # 7. Strength and Factor-of-Safety Verification
 
@@ -153,7 +152,58 @@ Since compression members can fail through buckling before reaching the material
 
 # 8. Vertical Deflection Analysis
 
-The bridge must also satisfy the maximum vertical deflection requirement of 25mm.  
+The bridge must also satisfy the maximum vertical deflection requirement of 25mm. Unit-load method calculation is used to analyze the real structure, and to apply a virtual unit load. 
+
+Recall that the total vertical load per truss is **15+2.23=17.23**, and that the support reactions are **A_y=B_y=17.23/2=8.62 kN**. If we apply a 1kN downward vertical load at the center bottom joint H, the virtual support reactions would be **A_y=B_y=0.5kN**, giving a horizontal virtual reaction of zero.
+
+| Member | Virtual Force (kN) | Type |
+|---|---|---|
+| FG | 0.000 | Zero |
+| GH | +0.625 | Tension |
+| HI | +0.625 | Tension |
+| IJ | 0.000 | Zero |
+| AB | -0.625 | Compression |
+| BC | -1.250 | Compression |
+| CD | -1.250 | Compression |
+| DE | -0.625 | Compression |
+| AF | -0.500 | Compression |
+| BG | -0.500 | Compression |
+| CH | -0.000 | Compression |
+| DI | -0.500 | Compression |
+| EJ | -0.500 | Compression |
+| BF | +0.8004 | Tension |
+| BH | +0.8004 | Tension |
+| DH | +0.8004 | Tension |
+| DJ | +0.8004 | Tension |
+
+The diagonal virtual force is calculated to be **0.5/(2.4/3.842)=0.8004**. The resulting deflections are calculated and displayed below.
+
+Given:
+• L = 3
+• A = 564e-6
+• E = 200e9
+
+| Member | N_i | n_i | delta_i |
+|---|---|---|---|
+| FG | 0.000 | 0.000 | 0.000 |
+| GH | +8.028 | +0.625 | 0.133 |
+| HI | +8.028 | +0.625 | 0.133 |
+| IJ | 0.000 | 0.000 | 0.000 |
+| AB | -8.028 | -0.625 | 0.133 |
+| BC | -10.704 | -1.250 | 0.356 |
+| CD | -10.704 | -1.250 | 0.356 |
+| DE | -8.028 | -0.625 | 0.133 |
+| AF | -6.623 | -0.500 | 0.070 |
+| BG | -2.407 | -0.500 | 0.026 |
+| CH | -0.182 | -0.000 | 0.000 |
+| DI | -2.407 | -0.500 | 0.026 |
+| EJ | -6.623 | -0.500 | 0.070 |
+| BF | +10.281 | +0.8004 | 0.280 |
+| BH | +3.427 | +0.8004 | 0.093 |
+| DH | +10.281 | +0.8004 | 0.280 |
+| DJ | +3.427 | +0.8004 | 0.093 |
+
+The sum of all vertical deflections delta_i from all 17 members is 2.185 mm, which is less than the maximum allowable vertical deflection of 25 mm. 
 
 # 9. Total Structural Mass Calculation
 
@@ -161,5 +211,6 @@ Recall that the mass of one longitudinal truss is **(7850)(564e-6)(51.367)=227.4
 
 # 10. Design Comparison
 
+This proposed design fails the buckling requirement. Therefore, other alternatives are proposed.
 
 # 11. Final Engineering Recommendations
