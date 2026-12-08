@@ -34,8 +34,6 @@ member.
 3. Verifying that the structure meets the required factor of safety.
 4. Minimizing the total weight of the structure while satisfying all design requirements.
 
-## 1.3 Broader engineering motivation
-
 ---
 
 # 2. Design Requirements
@@ -68,53 +66,49 @@ kN total vertical load.
 
 # 3. Preliminary Truss Configuration
 
-
-## 3.1 Factor of Safety
-
-The factor of safety is calculated as:
-
-\[
-FOS=\frac{\text{Nominal member capacity}}
-{\text{Calculated member demand}}
-\]
-
-
-## 3.2 Truss Type
+## 3.1 Truss Type
 
 I chose a Pratt truss for design, since it puts long diagonal members in tension, while keeping shorter vertical members in compression. This
 design type saves material and weight. Because tension members resist buckling, thinner and lighter materials can be used. 
 
-
 # 4. Structural Loading and Support Reactions
 
+## 4.1 Pedestrian loading
+
+## 4.2 Joint loading
+
+## 4.3 Support reactions
 
 # 5. Material and Cross-Section Selection
 
+## 5.1 Material
 
-# 6. Complete Member-Force Analysis
+## 5.2 Cross-Section
 
+# 6.Complete Member-Force Analysis
 
-# 7. Self-Weight and Updated Support Reactions
+## 6.1 Analysis method
 
-# 8. Strength and Factor-of-Safety Verification
+## 6.2 Member-force results
 
-# 9. Vertical Deflection — Unit-Load Method
+## 6.3 Self-weight and updated reactions
 
-# 10. Structural Mass Calculation
+# 7. Strength and Factor-of-Safety Verification
 
-# 11. Design Iterations and Mass Optimization
+## 7.1 Factor of Safety
 
+The factor of safety is calculated as:
 
-# 12. Multi-Criteria Engineering Decision Analysis
+$$
+FOS=\frac{\text{Nominal member capacity}}
+{\text{Calculated member demand}}
+$$
 
+## 7.2 Tensile yielding
 
-# 13. Sustainability and Renewable Energy Engineering Perspective
+## 7.3 Compression-member buckling
 
+# 8. Design Comparison
 
-# 14. Limitations 
-
-
-# 15. Final Engineering Recommendations
-
-# References
+# 9. Final Engineering Recommendations
 
