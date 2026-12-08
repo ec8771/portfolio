@@ -124,7 +124,7 @@ Equilibrium equations (**sum F_x=0**, **sum F_y=0**) are applied at each joint u
 | BC | -10.704 | Compression |
 | CD | -10.704 | Compression |
 | DE | -8.028 | Compression |
-| AF | Compression |
+| AF | -6.623 | Compression |
 | BG | -2.407 | Compression |
 | CH | -0.182 | Compression |
 | DI | -2.407 | Compression |
