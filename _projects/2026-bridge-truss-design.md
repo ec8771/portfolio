@@ -93,15 +93,53 @@ The horizontal reaction is zero: **Ax=0**. Because the pedestrian loading is sym
 
 ## 5.1 Material
 
+I chose the material ASTM A500 Grade C structural steel, which is high-strength carbon steel and provides both high strength and stiffness.
+
+Versus concrete, steel is much lighter for a given strength; versus timber: steel handles heavier loads and is more durable. I chose Grade C over Grade B, since Grade C provides a higher minimum yield strength while maintaining approximately the same elastic modulus and density. 
+
+| Property | Value |
+|---|---:|
+| Yield strength, \(F_y\) | 345 MPa |
+| Elastic modulus, \(E\) | 200 GPa |
+| Density, \(\rho\) | 7,850 kg/m³ |
+
 ## 5.2 Cross-Section
+A uniform 50 × 50 × 3 mm square hollow section is selected for all truss members.
 
-# 6.Complete Member-Force Analysis
+Using an idealized square hollow section: **A=B^2-(B-2t)^2=A=50^2-44^2=564 mm^2**. 
+The second moment of area is **I=(B^4-(B-2t)^4)/(12)=208,492 mm^4**.
 
-## 6.1 Analysis method
+# 6. Member-Force Analysis
 
-## 6.2 Member-force results
+## 6.1 Member-force results
 
-## 6.3 Self-weight and updated reactions
+Equilibrium equations (**sum F_x=0**, **sum F_y=0**) are applied at each joint. Work is shown in the diagram below, and the following table summarizes the forces for one longitudinal truss.
+
+| Member | Connectivity | Force (kN) | Type |
+|---|---|---:|---|
+| Bottom chord | B0–B1 | 0.000 | Zero |
+| Bottom chord | B1–B2 | +8.028 | Tension |
+| Bottom chord | B2–B3 | +8.028 | Tension |
+| Bottom chord | B3–B4 | 0.000 | Zero |
+| Top chord | T0–T1 | -8.028 | Compression |
+| Top chord | T1–T2 | -10.704 | Compression |
+| Top chord | T2–T3 | -10.704 | Compression |
+| Top chord | T3–T4 | -8.028 | Compression |
+| Vertical | B0–T0 | -6.623 | Compression |
+| Vertical | B1–T1 | -2.407 | Compression |
+| Vertical | B2–T2 | -0.182 | Compression |
+| Vertical | B3–T3 | -2.407 | Compression |
+| Vertical | B4–T4 | -6.623 | Compression |
+| Diagonal | T0–B1 | +10.281 | Tension |
+| Diagonal | T1–B2 | +3.427 | Tension |
+| Diagonal | T4–B3 | +10.281 | Tension |
+| Diagonal | T3–B2 | +3.427 | Tension |
+
+The maximum tensile force is **10.281 kN**, and the maximum compressive force is **10.704 kN**.
+
+## 6.2 Self-weight and updated reactions
+
+The total member length is **4(3)+4(3)+5(2.4)+4(3.842)=51.367 m**. The mass of one truss is **(7850)(564e-6)(51.367)=227.4 kg**. The self-weight is **W=227.4(9.81)=2.23 kN**. The total vertical load per truss is **15+2.23=17.23**. By symmetry, the updated support reactions are: ** A_y=B_y=17.23/2=8.62 kN**.
 
 # 7. Strength and Factor-of-Safety Verification
 
