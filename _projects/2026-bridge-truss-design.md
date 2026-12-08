@@ -71,7 +71,8 @@ kN total vertical load.
 I chose a Pratt truss for design, since it puts long diagonal members in tension, while keeping shorter vertical members in compression. This
 design type saves material and weight. Because tension members resist buckling, thinner and lighter materials can be used. 
 
-My bridge will use 4 panels, each of the length
+My bridge will use 4 panels, each of the length:
+
 $$
 a=\frac{L}{n}=\frac{12}{4}=3\text{ m}
 $$
