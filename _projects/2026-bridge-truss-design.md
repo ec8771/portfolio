@@ -78,7 +78,7 @@ The total pedestrian load is: **30 kN**.
 Assuming equal load distribution, each parallel longitudinal truss carries **30/2=15 kN** load, or the equivalent uniformly distributed load on each truss as **15kN/12m=1.25 kN/m**.
 
 ## 4.2 Joint loading
-The overall load is transferred to the bottom chord joints. For interior joints: **(1.25)(3)=3.75kN**, while the two end joints receive **1.25(3/2)=1.875 kN**. The total applied pedestrian load on one truss is **2(1.875)+3(3.75)=15 kN**. 
+The overall load is transferred to the bottom chord joints. For the three interior joints: **(1.25)(3)=3.75kN**, while the two end joints receive **1.25(3/2)=1.875 kN**. The total applied pedestrian load on one truss is **2(1.875)+3(3.75)=15 kN**, and the sum of all tributary lengths is **1.875(2)+3.750(3)=12m**. In other words, the three interior joints each carry one full 3m panel length, while the two end joints each carry half a panel length.
 
 ## 4.3 Support reactions
 
@@ -96,11 +96,16 @@ Versus concrete, steel is much lighter for a given strength; versus timber: stee
 |---|---:|
 | Yield strength | 345 MPa |
 | Elastic modulus | 200 GPa |
-| Density | 7,850 kg/m³ |
+| Density | 7,850 kg/m^3 |
 
 ## 5.2 Cross-Section
-I chose a uniform 50 × 50 × 3 mm square hollow section for all truss members. Using an idealized square hollow section: **A=B^2-(B-2t)^2=A=50^2-44^2=564 mm^2**. 
-The second moment of area is **I=(B^4-(B-2t)^4)/(12)=208,492 mm^4**.
+Three uniform square hollow sections were compared in this proposal. The three candidate sections were evaluated using the same truss geometry, material properties, with the only difference being the cross-sectional area. Using an idealized square hollow section: **A=B^2-(B-2t)^2**. The second moment of area is **I=(B^4-(B-2t)^4)/(12)**.
+
+| Design | Cross-section (mm) | Cross-sectional Area (mm^2) | Second Moment (mm^4) | 
+|---|---|---|---|
+| A | 50 x 50 x 3 | 564 | 208,492 kg |
+| B | 40 x 40 x 3 | 444 | 101,972 kg |
+| B | 30 x 30 x 3 | 324 | 39,852 kg |
 
 # 6. Member-Force Analysis
 
@@ -108,73 +113,59 @@ The second moment of area is **I=(B^4-(B-2t)^4)/(12)=208,492 mm^4**.
 
 Equilibrium equations (**sum F_x=0**, **sum F_y=0**) are applied at each joint using method of joints. Work is shown in the diagram below, and the following table summarizes the forces for one longitudinal truss.
 
-| Member | Force (kN) | Type |
+| Member | Force (kN) | Force type |
 |---|---|---|
-| FG | 0.000 | Zero |
-| GH | +8.028 | Tension |
-| HI | +8.028 | Tension |
-| IJ | 0.000 | Zero |
-| AB | -8.028 | Compression |
-| BC | -10.704 | Compression |
-| CD | -10.704 | Compression |
-| DE | -8.028 | Compression |
-| AF | -6.623 | Compression |
-| BG | -2.407 | Compression |
-| CH | -0.182 | Compression |
-| DI | -2.407 | Compression |
-| EJ | -6.623 | Compression |
-| BF | +10.281 | Tension |
-| BH | +3.427 | Tension |
-| DH | +10.281 | Tension |
-| DJ | +3.427 | Tension |
+| AB | 0.000 | Zero-force |
+| BC | +10.421 | Tension |
+| CD | +10.421 | Tension |
+| DE | 0.000 | Zero-force |
+| FG | −7.816 | Compression |
+| GH | −7.816 | Compression |
+| HI | −7.816 | Compression |
+| IJ | −7.816 | Compression |
+| AF | −6.411 | Compression |
+| BG | −0.144 | Compression |
+| CH | +3.894 | Tension |
+| DI | −0.144 | Compression |
+| EJ | −6.411 | Compression |
+| BF | +10.009 | Tension |
+| BH | −3.336 | Compression |
+| DH | −3.336 | Compression |
+| DJ | +10.009 | Tension |
 
-The maximum tensile force is **10.281 kN**, and the maximum compressive force is **10.704 kN**.
+The maximum tensile force is **10.421 kN**, and the maximum compressive force is **7.816 kN**.
 
 ## 6.2 Self-weight and updated reactions
 
-The total member length is **4(3)+4(3)+5(2.4)+4(3.842)=51.367 m**. The mass of one truss is **(7850)(564e-6)(51.367)=227.4 kg**. The self-weight is **W=227.4(9.81)=2.23 kN**. The total vertical load per truss is **15+2.23=17.23**. By symmetry, the updated support reactions are: **A_y=B_y=17.23/2=8.62 kN**.
+The total member length is **4(3)+4(3)+5(2.4)+4(3.842)=51.367 m**. The mass of one truss is **(7850)(444e-6)(51.367)=179.0 kg**. The self-weight is **W=179.0(9.81)=1756.33 N = 1.756 kN**. The total vertical load per truss is **15+1.756=16.756**. By symmetry, the updated support reactions are: **A_y=B_y=16.756/2=8.378 kN**. The horizontal reaction remains zero.
 
 # 7. Strength and Factor-of-Safety Verification
 
 ## 7.1 Factor of Safety
 
-The required minimum factor of safety FOS is **2.0**.
+The required minimum factor of safety FOS is **2.0**. The following checks are shown for the selected 40 x 40 x 3 mm design.
 
 ## 7.2 Tensile yielding
 
-The maximum tensile stress is **10281/564=18.23 MPa**; therefore, **FOS_t =345/18.23=18.93**. The tensile members satisfy the required factor of safety. The maximum compressive stress is **10704/564=18.98 MPa**; therefore, **FOS_c= 345/18.98=18.18**. This indicates that compressive yielding is also not the governing failure mode.
+The maximum tensile stress is **10.421/444=23.47 MPa**; therefore, **FOS_t =345/23.47=14.70**. The tensile members satisfy the required factor of safety (14.70 > 2). The maximum compressive stress is **7.816/444=17.60 MPa**; therefore, **FOS_c= 345/17.60=19.60**. The compressive members satisfy the required factor of safety (19.60 > 2).
 
 ## 7.3 Compression-member buckling
 
-Since compression members can fail through buckling before reaching the material yield strength, Euler's buckling equation is used for assessment. For an ideal pin-ended member, K = 1, and the longest compression chord members have a length of 3m. Therefore, **P_cr = {(pi)^2(200e9)(2.08492e-7)}/{(1*3)^2}=45.7kN**. **FOS_buckling = 45.7/10.704 = 4.27. This Euler calculation exceeds the required FOS of 2.0.** Therefore, the preliminary governing failure mode is member buckling. 
+Since compression members can fail through buckling before reaching the material yield strength, Euler's buckling equation is used for buckling assessment. For an ideal pin-ended member, K = 1, and the longest compression chord members have a length of 3m. Therefore, **P_cr = {(pi)^2(200e9)(1.0197e-7)}/{(1*3)^2}=22.36kN**. **FOS_buckling = 22.36/7.816 = 2.86.** This Euler calculation exceeds the required FOS of 2.0.
 
 # 8. Vertical Deflection Analysis
 
-The bridge must also satisfy the maximum vertical deflection requirement of 25mm. Unit-load method calculation is used to analyze the real structure, and to apply a virtual unit load. 
+The bridge must also satisfy the maximum vertical deflection requirement of 25mm. Unit-load method calculation is used to analyze the real structure, and to apply a virtual unit load. If we apply a 1kN downward vertical load at the center bottom joint H, the virtual support reactions would be **A_y=B_y=0.5kN**, giving a horizontal virtual reaction of zero.Vertical deflection at the center bottom joint C is evaluated using the unit-load method:
 
-Recall that the total vertical load per truss is **15+2.23=17.23**, and that the support reactions are **A_y=B_y=17.23/2=8.62 kN**. If we apply a 1kN downward vertical load at the center bottom joint H, the virtual support reactions would be **A_y=B_y=0.5kN**, giving a horizontal virtual reaction of zero.
-
-| Member | Virtual Force (kN) | Type |
-|---|---|---|
-| FG | 0.000 | Zero |
-| GH | +0.625 | Tension |
-| HI | +0.625 | Tension |
-| IJ | 0.000 | Zero |
-| AB | -0.625 | Compression |
-| BC | -1.250 | Compression |
-| CD | -1.250 | Compression |
-| DE | -0.625 | Compression |
-| AF | -0.500 | Compression |
-| BG | -0.500 | Compression |
-| CH | -0.000 | Compression |
-| DI | -0.500 | Compression |
-| EJ | -0.500 | Compression |
-| BF | +0.8004 | Tension |
-| BH | +0.8004 | Tension |
-| DH | +0.8004 | Tension |
-| DJ | +0.8004 | Tension |
-
-The diagonal virtual force is calculated to be **0.5/(2.4/3.842)=0.8004**. The resulting deflections are calculated and displayed below.
+| Member | Virtual Force (kN) |
+|---|---|
+| BC, CD | +1.250 |
+| FG, GH, HI, IJ | −0.625 |
+| AF, EJ | −0.500 |
+| BF, DJ | +0.800 |
+| BH, DH | −0.800 |
+| AB, DE, BG, DI | 0.000 |
+| CH | +1.000 |
 
 Given:
 • L = 3
@@ -201,20 +192,22 @@ Given:
 | DH | +10.281 | +0.8004 | 0.280 |
 | DJ | +3.427 | +0.8004 | 0.093 |
 
-The sum of all vertical deflections delta_i from all 17 members is 2.185 mm, which is less than the maximum allowable vertical deflection of 25 mm. 
+The sum of all vertical deflections delta_i from all 17 members is 2.743 mm, which is less than the maximum allowable vertical deflection of 25 mm. 
 
 # 9. Total Structural Mass Calculation
 
-Recall that the mass of one longitudinal truss is **(7850)(564e-6)(51.367)=227.4 kg**. The self-weight is **227.4(9.81)=2.23 kN**. The total vertical load per truss is **15+2.23=17.23 kN**. Therefore, the total mass is **227.4*2=454.8 kg**, and the total self-weight is **454.8(9.81)=4,461.59 N = 4.46 kN**.
+Recall that the mass of one longitudinal truss is **179 kg**. Therefore, the mass of two longitudinal trusses is **179*2=358 kg**, and the total self-weight is **358(9.81)=3.51 kN**. 
 
-# 10. Design Comparison
+# 10. Design Comparison + Final Engineering Recommendations
 
-This proposed design satisfies all FOS calculations (tensile and compressive stress, buckling, and vertical deflection requirements). However, by considering alternative cross-sections, the total structural mass can be reduced, while still satisfying design requirements (**FOS_minimum >= 2, delta_maximum <= 25 mm**). Because our original design dimensions are 50 x 50 x 3 mm, below are several example designs of the same steel material and initial truss geometry, but with smaller cross-sectional areas.
+Out of the three designs, the selected design A (40 x 40 x 3 mm) satisfies all FOS calculations (tensile and compressive stress, buckling, and vertical deflection requirements). In comparison, design B (50 x 50 x 3 mm), though it satisfies design requirements, has a larger structural mass and is thus less desirable. Design C (30 x 30 x 3 mm) fails the required buckling factor of safety (1.15 < 2). The calculations for member forces and deflections are listed below.
 
-| Design | Cross-section (mm) | Cross-sectional Area (mm^2) | Total Mass | FOS_min | delta_max |
-|---|---|---|---|---|---|
-| A | 50 x 50 x 3 | 564 | 454.8 kg | | |
-| B | 40 x 40 x 3 | 444 |
+| Design | Cross-section (mm) | Area (mm^2) | Total mass (kg) | FOS_min | Deflection_max |
+|---|---|---|---|---|---|---|
+| A | 40 × 40 × 3 mm | 444 | 358.1 | 2.86 | 
+| B | 50 × 50 × 3 mm | 564 | 454.8 | 5.70 | 2.22 | 
+| C | 30 × 30 × 3 mm | 324 | 262.0 | 1.15 |
 
 
-# 11. Final Engineering Recommendations
+Therefore, the 40 × 40 × 3 mm section is therefore the lightest of the three candidates that satisfies both the 2.0 Euler buckling factor of safety and the deflection limit. The 40 × 40 × 3 mm section is selected as the preliminary design for this project. 
+
