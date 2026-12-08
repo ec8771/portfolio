@@ -71,16 +71,23 @@ kN total vertical load.
 I chose a Pratt truss for design, since it puts long diagonal members in tension, while keeping shorter vertical members in compression. This
 design type saves material and weight. Because tension members resist buckling, thinner and lighter materials can be used. 
 
-My bridge will use 4 panels, each of the length **12/4=3m**. The diagonal length is **sqrt(3^2+2.4^2)=3.842m**
-$$
+## 3.2 Truss Dimensions
+My bridge will use 4 panels, each of the length **12/4=3m**. The diagonal length is **sqrt(3^2+2.4^2)=3.842m**. There are five bottom joints and five top joints, giving ten joints total. There are 17 members (4 bottom, 4 top, 5 vertical, and 4 diagonal). The truss will be supported by a pin at the left end and a roller at the right end.
 
 # 4. Structural Loading and Support Reactions
 
 ## 4.1 Pedestrian loading
 
+The total pedestrian load is: **30 kN**.
+
+Assuming equal load distribution, each parallel longitudinal truss carries **30/2=15 kN** load, or **15kN/12m=1.25 kN/m**.
+
 ## 4.2 Joint loading
+The overall load is transferred to the bottom chord joints. For interior joints: **(1.25)(3)=3.75kN**, while the two end joints receive **1.25(3/2)=1.875 kN**. The total applied pedestrian load on one truss is **2(1.875)+3(3.75)=15 kN**. 
 
 ## 4.3 Support reactions
+
+The horizontal reaction is zero: **Ax=0**. Because the pedestrian loading is symmetric, **MA=0, By(12)-15(6)=0**, giving **By=7.6 kN**. **Ay+By=15**, giving **Ay=7.5 kN**. 
 
 # 5. Material and Cross-Section Selection
 
