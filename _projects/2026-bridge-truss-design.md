@@ -152,12 +152,17 @@ The maximum tensile stress is **10281/564=18.23 MPa**; therefore, **FOS_t =345/1
 
 ## 7.3 Compression-member buckling
 
-Since compression members can fail through buckling before reaching the material yield strength, Euler's buckling equation is used for assessment. For an ideal pin-ended member, K = 1, and the longest compression chord members have a length of 3m. Therefore, **P_cr = {(pi)^2(200e9)(2.08492e-7)}/{(1*3)^2}=45.7kN**. **FOS_buckling = 45.7/10.704 = 4.27. This Euler calculation exceeds the required FOS of 2.0. Therefore, the preliminary governing failure mode is member buckling. 
+Since compression members can fail through buckling before reaching the material yield strength, Euler's buckling equation is used for assessment. For an ideal pin-ended member, K = 1, and the longest compression chord members have a length of 3m. Therefore, **P_cr = {(pi)^2(200e9)(2.08492e-7)}/{(1*3)^2}=45.7kN**. **FOS_buckling = 45.7/10.704 = 4.27. This Euler calculation exceeds the required FOS of 2.0.** Therefore, the preliminary governing failure mode is member buckling. 
 
-# Vertical Deflection Analysis
+# 8. Vertical Deflection Analysis
 
-# Total Structural Mass Calculation
+The bridge must also satisfy the maximum vertical deflection requirement of 25mm.  
 
-# 9. Design Comparison
+# 9. Total Structural Mass Calculation
 
-# 10. Final Engineering Recommendations
+Recall that the mass of one longitudinal truss is **(7850)(564e-6)(51.367)=227.4 kg**. The self-weight is **227.4(9.81)=2.23 kN**. The total vertical load per truss is **15+2.23=17.23**. Therefore, the total mass is **227.4*2=454.8 kg**, and the total self-weight is **454.8(9.81)=4461.59 kN**.
+
+# 10. Design Comparison
+
+
+# 11. Final Engineering Recommendations
