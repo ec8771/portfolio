@@ -82,7 +82,7 @@ The overall load is transferred to the bottom chord joints. For interior joints:
 
 ## 4.3 Support reactions
 
-The horizontal reaction is zero: **Ax=0**. Because the pedestrian loading is symmetric, **MA=0, By(12)-15(6)=0**, giving **By=7.6 kN**. **Ay+By=15**, giving **Ay=7.5 kN**. 
+The horizontal reaction is zero: **Ax=0**. Because the pedestrian loading is symmetric, **MA=0, By(12)-15(6)=0**, giving **By=7.5 kN**. **Ay+By=15**, giving **Ay=7.5 kN**. 
 
 # 5. Material and Cross-Section Selection
 
@@ -99,9 +99,7 @@ Versus concrete, steel is much lighter for a given strength; versus timber: stee
 | Density | 7,850 kg/m³ |
 
 ## 5.2 Cross-Section
-A uniform 50 × 50 × 3 mm square hollow section is selected for all truss members.
-
-Using an idealized square hollow section: **A=B^2-(B-2t)^2=A=50^2-44^2=564 mm^2**. 
+I chose a uniform 50 × 50 × 3 mm square hollow section for all truss members. Using an idealized square hollow section: **A=B^2-(B-2t)^2=A=50^2-44^2=564 mm^2**. 
 The second moment of area is **I=(B^4-(B-2t)^4)/(12)=208,492 mm^4**.
 
 # 6. Member-Force Analysis
@@ -207,10 +205,16 @@ The sum of all vertical deflections delta_i from all 17 members is 2.185 mm, whi
 
 # 9. Total Structural Mass Calculation
 
-Recall that the mass of one longitudinal truss is **(7850)(564e-6)(51.367)=227.4 kg**. The self-weight is **227.4(9.81)=2.23 kN**. The total vertical load per truss is **15+2.23=17.23**. Therefore, the total mass is **227.4*2=454.8 kg**, and the total self-weight is **454.8(9.81)=4461.59 kN**.
+Recall that the mass of one longitudinal truss is **(7850)(564e-6)(51.367)=227.4 kg**. The self-weight is **227.4(9.81)=2.23 kN**. The total vertical load per truss is **15+2.23=17.23 kN**. Therefore, the total mass is **227.4*2=454.8 kg**, and the total self-weight is **454.8(9.81)=4,461.59 N = 4.46 kN**.
 
 # 10. Design Comparison
 
-This proposed design fails the buckling requirement. Therefore, other alternatives are proposed.
+This proposed design satisfies all FOS calculations (tensile and compressive stress, buckling, and vertical deflection requirements). However, by considering alternative cross-sections, the total structural mass can be reduced, while still satisfying design requirements (**FOS_minimum >= 2, delta_maximum <= 25 mm**). Because our original design dimensions are 50 x 50 x 3 mm, below are several example designs of the same steel material and initial truss geometry, but with smaller cross-sectional areas.
+
+| Design | Cross-section (mm) | Cross-sectional Area (mm^2) | Total Mass | FOS_min | delta_max |
+|---|---|---|---|---|---|
+| A | 50 x 50 x 3 | 564 | 454.8 kg | | |
+| B | 40 x 40 x 3 | 444 |
+
 
 # 11. Final Engineering Recommendations
