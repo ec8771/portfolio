@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Repurposing Cornell HEB Solar Panels 
-description: CEE 4210: Renewable Energy Systems Project
+description: "CEE 4210: Renewable Energy Systems Project"
 technologies:
   - Solar PV Systems
   - Solar Energy Modeling (PVWatts)
