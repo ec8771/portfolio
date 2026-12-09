@@ -22,25 +22,25 @@ The following table summarizes the key characteristics and calculated parameters
 |  | Heat source | Ground Source Heat Pump |
 |  | COP of heat source | 4.5 |
 |  | Annual heating electricity consumption | Without Internal Gain: 25,000 kWh; With Internal Gain: 24,000 kWh |
-| Client Characteristics | Total annual electricity consumption for electrical loads | $1.050 \times 10^8$ kJ |
-|  | Total annual energy consumption for water heating | $1.0 \times 10^8$ kJ |
+| Client Characteristics | Total annual electricity consumption for electrical loads | $1.050e8$ kJ |
+|  | Total annual energy consumption for water heating | $1.0e8$ kJ |
 | Annual Electricity Supply | Solar panel efficiency | 20% |
 |  | Nameplate capacity | 1,050 kW |
 |  | Solar panel area | 11,250 ft² |
 |  | Installation location | Ground-mounted |
 |  | System tilt and orientation | Fixed open-rack installation at a 30° tilt and 180° azimuth |
-|  | Annual electricity generation | $1.3 \times 10^9$ kJ |
+|  | Annual electricity generation | $1.3e9$ kJ |
 
 Based on the results presented in Table 8, the total annual energy consumption of the designed house can be calculated as follows:
 
 $$
-\begin{aligned}
-E_{\text{total}} &= 1.050 \times 10^8 + 1.0 \times 10^8 \\
-&\quad + 25,000 \times 3,600 \\
-&= 3.0 \times 10^8 \text{ kJ}
-\end{aligned}
+E_{\text{total}} =
+1.050 \times 10^8
++ 1.0 \times 10^8
++ 25,000 \times 3,600
+= 3.0 \times 10^8 \text{ kJ}
 $$
 
-The calculated total annual energy consumption is approximately $3.0 \times 10^8$ kJ, which is significantly lower than the annual electricity generation of $1.3 \times 10^9$ kJ from the solar panels. Therefore, the designed house achieves net-zero energy status.
+The calculated total annual energy consumption is approximately $3.0e8$ kJ, which is significantly lower than the annual electricity generation of $1.3 \times 10^9$ kJ from the solar panels. Therefore, the designed house achieves net-zero energy status.
 
 See [attached PDF](/portfolio/assets/engri-1165-final-report.pdf) for full report.
