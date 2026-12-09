@@ -1,13 +1,13 @@
 ---
 layout: project
 title: Repurposing Cornell HEB Solar Panels 
-description: "CEE 4210: Renewable Energy Systems Project""
+description: "CEE 4210: Renewable Energy Systems Project"
 technologies:
   - Solar Energy Modeling (PVWatts)
   - Solar Array Design
 featured: true   # change to true to always show this project on your home page
-image: 
-imagealt: 
+image: assets/images/tst-boces.png
+imagealt: "Preliminary solar array design for TST Boces"
 ---
 
 # Abstract
