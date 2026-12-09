@@ -18,4 +18,4 @@ Building on the identified redevelopment opportunity, this analysis evaluates th
 
 Collectively, the results demonstrate that diverse deployment strategies can effectively utilize second-life PV panels while satisfying both energy production targets and experiential learning goals.
 
-See [attached PDF](/assets/CEE-4210-Final-Report.pdf) for full report.
+See [attached PDF](portfolio/assets/CEE-4210-Final-Report.pdf) for full report.
