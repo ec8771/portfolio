@@ -9,7 +9,6 @@ technologies:
 featured: true   # change to true to always show this project on your home page
 image: assets/images/anammox-graph.png
 imagealt: "Seasonal tradeoff results between flow and temperature over 12 months"
-"
 ---
 
 # Project Background
