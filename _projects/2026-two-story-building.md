@@ -3,6 +3,7 @@ layout: project
 title: Two-Story Building Earthquake Simulation
 description: "ENGRD 3200: Engineering Computations Project"
 technologies:
+  - MatLab
   - Python
 featured: true   # change to true to always show this project on your home page
 image: /assets/images/two-story-building.png
