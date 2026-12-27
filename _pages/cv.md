@@ -58,7 +58,7 @@ and data-driven engineering solutions.
 
 ## Work Experience
 
-- **Market Operations – Distributed Resources Operations Intern, New York Independent System Operator (NYISO)**  
+- **New York Independent System Operator (NYISO) – Distributed Resources Operations Intern, Market Operations**  
   May 2026 – August 2026
   - Developed and implemented a Python-based GUI tool to automate New York Customer Baseline Load (NY CBL) calculations and Special Case Resource (SCR) validation processes.
   - Streamlined market operations workflows through automation and authored comprehensive procedural documentation for the validation GUI, contributing to an estimated $20 million in cost savings for NYISO.
