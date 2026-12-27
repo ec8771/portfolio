@@ -21,10 +21,7 @@ sustainable infrastructure, renewable energy systems, environmental research, et
 
 ## Education
 - **Cornell University**  
-  *Bachelor of Science in Environmental Engineering and Biometry/Statistics*
-  
-  *Minor: Sustainable Energy Systems*
-  
+  *Bachelor of Science in Environmental Engineering and Biometry/Statistics; Minor in Sustainable Energy Systems*
   Graduation: May 2027
 
 ---
