@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Groton Culvert Design Engineering Report
+title: Culvert Hydraulic Design and Alternatives Analysis
 description: "BEE 4730: Watershed Engineering Project"
 technologies:
   - StreamStats
