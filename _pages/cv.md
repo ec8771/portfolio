@@ -29,7 +29,7 @@ and data-driven engineering solutions.
 
 ## Skills
 - **Software:** Autodesk Fusion 360, SolidWorks, ANSYS, Figma
-- **Programming:** Python, MATLAB  
+- **Programming:** Python, MATLAB, Java, Julia, HTML/CSS/JavaScript
 - **Tools:** 3D Printing, Laser Cutting
 
 ---
@@ -71,10 +71,15 @@ and data-driven engineering solutions.
   - Coach students through experiential learning activities designed to strengthen academic understanding and classroom engagement.
   - Perform administrative responsibilities, including parent communication, student pick-up coordination, and phone inquiries.
   - Design company branding materials, including logos and five promotional advertisement flyers.
+  
 ---
 
 ## Achievements & Certifications
-- Nexus Scholar, Cornell Arts & Sciences,  2024  
+- ESWCon Design Challenge 3rd Place, ESW Conference, 2026
+- Nexus Scholar, Cornell Arts & Sciences, 2024
+- ESW Operations Rookie Award, Cornell ESW, 2024
+- Stuyvesant HS Girls Varsity Table Tennis Coaches Award, PSAL, 2023
+- Gina Sorbera Memorial Award, I.S. 24, 2019
 
 ---
 
