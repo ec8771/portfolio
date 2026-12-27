@@ -12,17 +12,17 @@ permalink: /cv/
 
 ## Objective
 Undergraduate at Cornell University pursuing double studies in 
-Environmental Engineering and Biometry/Statistics, with a strong interest 
-in applying engineering, data science, and scientific research to 
-address complex environmental challenges. Seeking opportunities in 
-sustainable infrastructure, renewable energy systems, environmental research, 
-and data-driven engineering solutions.
+Environmental Engineering and Biometry/Statistics. Seeking
+opportunities to apply engineering, data science, and scientific research to 
+address complex environmental challenges. Interested in 
+sustainable infrastructure, renewable energy systems, environmental research, etc.
 
 ---
 
 ## Education
 - **Cornell University**  
-  *Bachelor of Science in Environmental Engineering and Biometry/Statistics*  
+  *Bachelor of Science in Environmental Engineering and Biometry/Statistics*
+  *Minor: Sustainable Energy Systems*
   Graduation: May 2027
 
 ---
