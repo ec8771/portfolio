@@ -128,6 +128,7 @@ and data-driven engineering solutions.
 **Showcase Committee Member & Dancer, Assorted Aces**
   - Perform in group dance showcases, collaborating with fellow dancers to prepare and execute choreographed performances.
   - Collaborate with committee members to organize and coordinate showcases, including script creation, logistical planning, etc.
+
 ---
 
 ## References
