@@ -57,6 +57,12 @@ and data-driven engineering solutions.
 ---
 
 ## Work Experience
+
+- **Market Operations – Distributed Resources Operations Intern, New York Independent System Operator (NYISO)**  
+  May 2026 – August 2026
+  - Developed and implemented a Python-based GUI tool to automate New York Customer Baseline Load (NY CBL) calculations and Special Case Resource (SCR) validation processes.
+  - Streamlined market operations workflows through automation and authored comprehensive procedural documentation for the validation GUI, contributing to an estimated $20 million in cost savings for NYISO.
+   
 - **Cornell Sparks Lab, Lab Intern**  
   May 2024 – May 2026
   - Conduct interdisciplinary research on isotope fractionation, atmospheric biomonitoring using lichens, and geometric morphospaces of fish species in Catatonk Creek.
@@ -64,14 +70,14 @@ and data-driven engineering solutions.
   - Develop mass spectrometer standards for global research projects, ensuring precision and consistency in isotope analysis.
   - Present research findings at the Nexus Scholars Conference.
   
-  
+ 
 - **iC Learning Center, Teaching Assistant**  
   January 2023 – July 2025
   - Develop Common Core-aligned lesson plans and instructional worksheets for K–8 Mathematics, English Language Arts, and Writing.
   - Coach students through experiential learning activities designed to strengthen academic understanding and classroom engagement.
   - Perform administrative responsibilities, including parent communication, student pick-up coordination, and phone inquiries.
   - Design company branding materials, including logos and five promotional advertisement flyers.
-  
+
 ---
 
 ## Achievements & Certifications
