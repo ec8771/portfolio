@@ -115,16 +115,19 @@ and data-driven engineering solutions.
   - Proctor competitions involving more than 60 middle and high school teams from across the nation.
   - Assist with award ceremonies and event operations.
 
-**Creative Director, Guac Magazine**
+**Creative Director & Designer & Writer, Guac Magazine**
   - Lead the creative department in designing and publishing Cornell's award-winning semesterly travel publication.
   - Collaborate with designers to use Figma in developing cohesive layouts for student-written travel articles.
   - Author and edit magazine issues exploring travel to different destinations.
 
-**Internal Affairs Chair, Project Hope at Cornell**
+**Internal Affairs Chair & Fundraising Committee Member, Project Hope at Cornell**
   - Collaborate with committees to organize fundraising initiatives supporting educational opportunities in rural Hong Kong and China.
   - Coordinate campus-wide events, fundraisers, and community engagement activities.
   - Lead monthly general meetings and organize organization-wide social events.
 
+**Showcase Committee Member & Dancer, Assorted Aces**
+  - Perform in group dance showcases, collaborating with fellow dancers to prepare and execute choreographed performances.
+  - Collaborate with committee members to organize and coordinate showcases, including script creation, logistical planning, etc.
 ---
 
 ## References
