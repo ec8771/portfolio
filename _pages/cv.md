@@ -21,8 +21,8 @@ sustainable infrastructure, renewable energy systems, environmental research, et
 
 ## Education
 - **Cornell University**  
-  *Bachelor of Science in Environmental Engineering and Biometry/Statistics*
-  Graduation: May 2027
+  - *Bachelor of Science in Environmental Engineering and Biometry/Statistics*
+  - Graduation: May 2027
 
 ---
 
